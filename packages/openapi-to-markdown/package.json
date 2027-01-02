@@ -55,7 +55,7 @@
     "@scalar/helpers": "workspace:*",
     "@scalar/json-magic": "workspace:*",
     "@scalar/workspace-store": "workspace:*",
-    "html-minifier-terser": "^7.2.0",
+    "html-minifier-terser": "^8.0.0",
     "rehype-parse": "^9.0.1",
     "rehype-remark": "^10.0.1",
     "rehype-sanitize": "^6.0.0",
