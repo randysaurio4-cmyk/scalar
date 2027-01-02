@@ -68,7 +68,7 @@ catalogs:
     fastify: ^5.8.1
     flatted: ^3.4.0
     fuse.js: ^7.5.0
-    hono: ^4.12.7
+    hono: ^4.13.26
     get-port-please: 3.2.0
     github-slugger: 2.0.0
     js-base64: ^3.7.8
@@ -79,7 +79,7 @@ catalogs:
     monaco-editor: 0.54.0
     monaco-yaml: 5.4.1
     nanoid: ^5.1.6
-    next: ^15.5.14
+    next: ^15.5.29
     neverpanic: 0.0.8
     picomatch: ^4.0.4
     postcss: ^8.4.38
@@ -87,7 +87,7 @@ catalogs:
     react-dom: ^19.2.3
     react: ^19.2.3
     set-cookie-parser: 3.1.0
-    semver: 7.7.2
+    semver: 7.8.6
     shx: ^0.4.0
     supertest: '7.2.2'
     tailwindcss: ^4.3.3
@@ -99,7 +99,7 @@ catalogs:
     vite-ssg: 28.3.0
     vite-svg-loader: 5.1.1
     vite-plugin-css-injected-by-js: ^5.0.2
-    vite: 8.1.5
+    vite: 8.1.7
     vitest: 4.1.10
     vue-router: 5.0.4
     vue-tsc: ^3.3.8
